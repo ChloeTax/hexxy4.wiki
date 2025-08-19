@@ -9,7 +9,7 @@ this is our golden rule, and it is grounds for consequence all on its own; being
 ### Other Rules
 the rules of the Petrak@'s Mods discord server apply in full effect over the minecraft server. moderative action taken on that discord server will be reflected here and its rules will be enforced.
 
-do not abuse bugs without telling admins. duplication exploits, security leaks, and other issues* should be reported on the [issue tracker](http://github.com/Chloetax/Hexxy4), and if necessary, brought up to chloe, myself (just_laniakea), or another admin.
+do not abuse bugs. deliberately keeping an exploit secret is a bannable offense. duplication glitches, security leaks, and other issues* should be reported on the [issue tracker](http://github.com/Chloetax/Hexxy4), and if urgent or otherwise necessary, brought up to chloe, myself (just_laniakea), or another admin.
 
 *some exploits are less glaring and may seem harmless. this does not change the rule. if you're doing something exploity, the admins should know about it.
 
