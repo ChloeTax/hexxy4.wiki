@@ -5,6 +5,19 @@ the pack also makes use of [packwiz](https://packwiz.infra.link/) to automagical
 
 main branch: https://hexxytest.hexxy.media/packdownload/hexxy4.zip, dev branch (unstable): https://hexxytest.hexxy.media/packdownload/hexxy4-dev.zip
 
+## networking
+
+we have raknetify, it's not default, as it may not let you join with all network configurations
+
+but it should help a lot if you have poor network conditions
+
+you can enable it in the optional mods, and then connect to
+
+`raknet;hexxytest.hexxy.media` (main)
+
+`raknet;hexxytest.hexxy.media:35565` (dev)
+
+to use it
 
 ## Common Problems
 
