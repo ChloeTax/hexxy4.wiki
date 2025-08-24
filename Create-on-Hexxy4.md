@@ -36,3 +36,8 @@ gives an advantage over wisp's media leaking, and offers a nice in-world applica
 
 ### Fans (Smoking/Washing)
 **Hexical** adds new smelting patterns which imitate smoking, blasting, and regular smelting recipes (with hexal adding a smelt spell as well). the **Hexical** Dye spell can restore most vanilla things to white, and where this fails (the dye spell may be able to adapt to cover them) the _Supplementaries Soap_ item may suffice.
+
+### Block Renewability (Cobblestone processing tree)
+Chloe has provided an interesting new solution to the pack via her custom **Sample Block** spell, which spawns a block in, costing only media. it picks which block to spawn based on the biome it's in, meaning you can use it in other dimensions! the probability data is supplied by Fabrication's block frequency export index.
+
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/5b3c840d-28f6-40b6-9051-6374cfdd89c0" />
