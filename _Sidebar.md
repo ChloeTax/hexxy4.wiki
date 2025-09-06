@@ -2,7 +2,7 @@
    * [Create on Hexxy4](https://github.com/ChloeTax/hexxy4/wiki/Create-on-Hexxy4)
    * Mod configs
      * [Fabrication changes](https://github.com/ChloeTax/hexxy4/wiki/Fabrication-Changes)
-     * [Carpetmod changes](https://github.com/ChloeTax/hexxy4/wiki)
+     * [Carpetmod changes](https://github.com/ChloeTax/hexxy4/wiki/Carpetmod-Changes)
      * [Everbook iotas](https://github.com/ChloeTax/hexxy4/wiki/Blacklisted-iotas)
    * [Troubleshooting](https://github.com/ChloeTax/hexxy4/wiki/Troubleshooting)
    * [Changelogs](https://github.com/ChloeTax/hexxy4/wiki/Changelogs)
