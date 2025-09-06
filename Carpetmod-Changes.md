@@ -1,3 +1,4 @@
+```
 silverFishDropGravel true
 repeaterPriorityFix true
 dispensersFillMinecarts true
@@ -41,5 +42,6 @@ defaultLoggers tps
 chickenShearing true
 dispensersPotPlants true
 blockStateSyncing true
+```
 
 TODO: descriptions for all these
