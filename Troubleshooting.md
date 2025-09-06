@@ -21,3 +21,29 @@ to use it
 
 ## Common Problems
 
+### No java
+
+if your log ends with something like
+
+```
+Running Pre-Launch command: -jar packwiz-installer-bootstrap.jar https://hexxytest.hexxy.media/pack/main/pack.toml
+The process failed to start.
+Pre-Launch command failed with code 0.
+```
+(notice the lack of `java` before `-jar`)
+
+it means prism doesn't know the path to your java install
+
+on the modpack, you can click `Edit > Settings > Java` and then either `Auto-detect...` and select your java install, or if that doesn't work, select `Download Java` and choose a version to use for the pack
+
+## Uncommon Problems
+
+### Prism launch fail
+it's only happened once, but if you get logs that look like
+```
+Prism Launcher version: 9.4 (archlinux)
+Instance update failed because: Component metadata update task failed while downloading from remote server:
+One or more subtasks failed
+```
+then try updating prism
+
