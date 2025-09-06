@@ -35,3 +35,5 @@ a non-exhaustive summary from the config file:
 - from the Balance section:
   - Makes renaming an item on an anvil always cost one level. 
 - enabled a ton of fixes (all options in the Fixes Section are enabled)
+
+TODO: mention the ingame command to view all the changed configs, /fabrication:client summary_ui iirc
