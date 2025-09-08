@@ -5,7 +5,8 @@ the pack also makes use of [packwiz](https://packwiz.infra.link/) to automagical
 
 main branch: https://hexxytest.hexxy.media/packdownload/hexxy4.zip, dev branch (unstable): https://hexxytest.hexxy.media/packdownload/hexxy4-dev.zip
 
-## networking - wip
+## networking
+wip
 
 we have raknetify, it's not default, as it may not let you join with all network configurations
 
