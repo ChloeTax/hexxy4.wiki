@@ -2,7 +2,7 @@ When you join a server with distant horizons / chunky, you'll only see terrain i
 
 if you want to see (default) terrain before having visited the area, you can follow these steps
 
-TOTO: make it good
+TODO: make it good
 
 make a world called `bobby-fallback` with the server seed
 
