@@ -6,3 +6,5 @@
      * [Everbook iotas](https://github.com/ChloeTax/hexxy4/wiki/Blacklisted-iotas)
    * [Troubleshooting](https://github.com/ChloeTax/hexxy4/wiki/Troubleshooting)
    * [Changelogs](https://github.com/ChloeTax/hexxy4/wiki/Changelogs)
+   * Official server
+     * [Item Recovery](https://github.com/ChloeTax/hexxy4/wiki/Item-Recovery)
