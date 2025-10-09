@@ -9,3 +9,4 @@
    * Official server
      * [Connecting](https://github.com/ChloeTax/hexxy4/wiki/Connecting)
      * [Item Recovery](https://github.com/ChloeTax/hexxy4/wiki/Item-Recovery)
+     * [Rules](https://github.com/ChloeTax/hexxy4/wiki/Rules)
