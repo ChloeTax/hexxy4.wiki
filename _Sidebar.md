@@ -7,5 +7,6 @@
    * [Troubleshooting](https://github.com/ChloeTax/hexxy4/wiki/Troubleshooting)
    * [Changelogs](https://github.com/ChloeTax/hexxy4/wiki/Changelogs)
    * Official server
-     * [Connecting](https://github.com/ChloeTax/hexxy4/wiki/Connecting)
-     * [Item Recovery](https://github.com/ChloeTax/hexxy4/wiki/Item-Recovery)
+     * [Connecting](https://github.com/ChloeTax/hexxy4/wiki/Server_Connecting)
+     * [Item Recovery](https://github.com/ChloeTax/hexxy4/wiki/Server_Item-Recovery)
+     * [Rules](https://github.com/ChloeTax/hexxy4/wiki/Server_Rules)
