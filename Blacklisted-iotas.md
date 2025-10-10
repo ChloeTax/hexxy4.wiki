@@ -2,7 +2,7 @@
 - caduceus:continuation/delimited
 + complexhex:complexnumber
 + complexhex:quaternion
-- complexhex:bubble
++ complexhex:bubble
 + complexhex:long
 + complexhex:expr
 - ephemera:potion
