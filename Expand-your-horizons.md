@@ -13,4 +13,4 @@ when you log in, it'll start generating distant horizons terrain<br>when you've 
 if you want to generate bobby terrain too then you'll need to run /chunky radius set <world radius> and /chunky border shape <world shape>
 and then run /chunky start minecraft:overworld, and then you can pause/resume that at any time, real known server terrain will take priority, so you dont need to worry about losing server chunks if you run this
 
-hexxycraft uses a border of 4096 radius and a hexagon shape, with a seed of `Iris`
+hexxycraft uses a border of 4096 radius and a hexagon shape, with a seed of `Iris`, that radius is also the default for distant horizons, so no changes are needed there
