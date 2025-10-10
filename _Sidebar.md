@@ -1,5 +1,6 @@
    * [Home](https://github.com/ChloeTax/hexxy4/wiki/Home)
    * [Create on Hexxy4](https://github.com/ChloeTax/hexxy4/wiki/Create-on-Hexxy4)
+   * [Expand yourhorizons](https://github.com/ChloeTax/hexxy4/wiki/Expand-your-horizons)
    * Mod configs
      * [Fabrication changes](https://github.com/ChloeTax/hexxy4/wiki/Fabrication-Changes)
      * [Carpetmod changes](https://github.com/ChloeTax/hexxy4/wiki/Carpetmod-Changes)
