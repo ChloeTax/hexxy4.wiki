@@ -4,7 +4,7 @@ if you want to see (default) terrain before having visited the area, you can fol
 
 TODO: make it good
 
-make a world called `bobby-fallback` with the server seed
+make a world called `bobby-fallback` with the server seed (the world folder needs to be called this, so if renaming an existing world, you need to change the folder name too)
 
 and make sure you have distant horizons and expanded ecosphere, and optionally bobby + chunky
 
