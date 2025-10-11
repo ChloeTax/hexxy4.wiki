@@ -39,7 +39,7 @@ on the modpack, you can click `Edit > Settings > Java` and then either `Auto-det
 
 ## Uncommon Problems
 
-### Blank screen on arch
+### Blank window on arch
 https://github.com/ChloeTax/hexxy4/issues/251
 
 <img width="503" height="295" alt="image" src="https://github.com/user-attachments/assets/78de64b3-9579-4f26-9e42-46e50f862d92" />
