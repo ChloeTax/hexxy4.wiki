@@ -30,7 +30,7 @@ examples:
 * for everything else (like shulker boxes or enchanted items), you could get the nbt data back as a file or something
 ***
 3. it was *another* player's fault
-   - if the players are teamed or break an item during consensual pvp or something, it'd use case 2
+   - if the players were teamed or broke an item during consensual pvp or something, it'd use case 2
    - otherwise, the player responsible will be removed and it'll use case 1
 
 this is for greifing / stealing / base exploding / etc, in the rare event that it happens
