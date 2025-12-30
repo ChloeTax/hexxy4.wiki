@@ -1,4 +1,4 @@
-When you join a server with distant horizons / chunky, you'll only see terrain if you've visited the area before
+When you join a server with distant horizons / bobby, you'll only see terrain if you've visited the area before
 
 if you want to see (default) terrain before having visited the area, you can follow these steps
 
